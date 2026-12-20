@@ -88,10 +88,10 @@ Process Monitor captured **387,747 total system events** in one runtime session.
 
 **Conclusion:** No observed event established malicious behaviour. This was not exhaustive endpoint analysis or an installation-diff audit.
 
-> **Evidence placeholder:** `evidence/05-procmon-process-tree.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *Process tree with application and WebView2 processes.*
 >
-> **Evidence placeholder:** `evidence/06-procmon-file-registry-activity.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *Filtered filesystem/Registry events; omit unrelated private paths.*
 
 ### 4. Controlled service discovery
@@ -116,10 +116,10 @@ The eventual result was `TcpTestSucceeded : True`. Debian also returned `HTTP/1.
 
 **Prior packet capture:** A Centipede scan produced inbound TCP SYN attempts to ports `80`, `443`, `22`, `445`, and `3389` (two observed attempts per port), but no attempt to `8080` was seen in that particular capture. A later scan *did* identify `8080`, so that capture cannot establish fixed port coverage or a scanner defect. The capture filter observed only scanner-to-Debian TCP packets, not responses.
 
-> **Evidence placeholder:** `evidence/07-tcpdump-syn-ports.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *Filtered TCP SYN capture showing observed destination ports.*
 >
-> **Evidence placeholder:** `evidence/08-tcp-8080-test-success.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *PowerShell `TcpTestSucceeded : True` for port 8080.*
 
 ### 5. Service identification (CONTROLLED FUNCTIONAL PASS)
@@ -133,10 +133,10 @@ In **Scan #5**, Centipede reported:
 
 The HTTP identification was consistent with the observed Python server response. The SSH version string was not independently validated against the installed package in this assessment.
 
-> **Evidence placeholder:** `evidence/09-scan-5-services.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *Centipede listing both open services.*
 >
-> **Evidence placeholder:** `evidence/10-scan-5-report.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *PDF report excerpt, with scope and service details.*
 
 ### 6. Service change detection (CONTROLLED FUNCTIONAL PASS)
@@ -157,10 +157,10 @@ Centipede's **Changes since last scan** panel expressly stated:
 
 This supports a **pass for the tested change-detection scenario**. It does not verify all service or change-detection cases.
 
-> **Evidence placeholder:** `evidence/11-scan-6-closed-port-change.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *Services screen showing the closed-8080 history entry.*
 >
-> **Evidence placeholder:** `evidence/12-scan-6-report.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *PDF report excerpt showing only OpenSSH.*
 
 ## Result summary
