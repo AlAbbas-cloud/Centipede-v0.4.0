@@ -38,7 +38,7 @@ I evaluated Centipede, a Windows network self-audit application, in a controlled
 
 **Tools:** PowerShell (`Get-FileHash`, `Test-NetConnection`), Microsoft Defender, Process Monitor, VMware Workstation, Linux `ip`, `ss`, `curl`, UFW, `tcpdump`, and Python's built-in HTTP server.
 
-> **Evidence placeholder:** `evidence/01-vmware-lab-settings.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *VMware LAN segment and network-adapter settings (redact host details).*
 
 ## Scope and permission
@@ -63,7 +63,7 @@ DEAC81ACE27B5744A57719E8251DF14FB44DF5122AB1B5C81A9CEFE27F7BA59E
 
 It matched the digest supplied by the developer (case-insensitive comparison). **This verifies consistency with the developer's reference file, not whether that file is safe.**
 
-> **Evidence placeholder:** `evidence/02-sha256-matching-hash.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *PowerShell digest and developer comparison; redact usernames if desired.*
 
 ### 2. Antivirus and installer reputation (SCREENING COMPLETED)
@@ -88,8 +88,10 @@ Process Monitor captured **387,747 total system events** in one runtime session.
 
 **Conclusion:** No observed event established malicious behaviour. This was not exhaustive endpoint analysis or an installation-diff audit.
 
-> **Evidence placeholder:** `Coming soon`  
+> **Evidence placeholder:**   
 > *Process tree with application and WebView2 processes.*
+>
+> ![Evidence](https://github.com/AlAbbas-cloud/Centipede-v0.4.0/blob/main/Process%20Treee.png)
 >
 > **Evidence placeholder:** `Coming soon`  
 > *Filtered filesystem/Registry events; omit unrelated private paths.*
