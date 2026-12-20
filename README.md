@@ -70,11 +70,13 @@ It matched the digest supplied by the developer (case-insensitive comparison). *
 
 Microsoft Defender custom scan: **1 file scanned, 0 threats detected**. Windows SmartScreen displayed an **unknown publisher** warning on the host. Inside the offline VM, SmartScreen could not be reached. These messages were recorded as installer/reputation observations, not evidence of malware.
 
-> **Evidence placeholder:** `evidence/03-defender-result.png`  
+> **Evidence placeholder:** `Coming soon`  
 > *Defender scan status.*
 >
-> **Evidence placeholder:** `evidence/04-smartscreen-warning.png`  
+> **Evidence placeholder:**  
 > *Installer warning (protect personal details).*
+> 
+> ![Evidence](https://github.com/AlAbbas-cloud/Centipede-v0.4.0/blob/main/Running%20.png)
 
 ### 3. Endpoint runtime observation (INITIAL REVIEW)
 
